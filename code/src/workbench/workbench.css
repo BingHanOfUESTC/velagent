@@ -1,0 +1,81 @@
+.wb-root { flex: 1; min-width: 0; min-height: 0; overflow: auto; background: #17191f; color: #e9ebef; padding: 22px 24px; font-size: 13px; }
+.wb-root h1 { font-size: 25px; font-weight: 650; }
+.wb-root h2 { font-size: 15px; font-weight: 650; margin-bottom: 12px; }
+.wb-root h3 { font-size: 13px; font-weight: 650; margin: 12px 0 7px; }
+.wb-root p, .wb-root small { color: #afb7c4; }
+.wb-heading, .wb-actions, .wb-project { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.wb-heading { justify-content: space-between; border-bottom: 1px solid #353942; padding-bottom: 15px; }
+.wb-project { gap: 12px; }
+.wb-toolbar { margin: 14px 0; }
+.wb-root button, .wb-root select, .wb-import { border: 1px solid #434956; background: #272b34; padding: 6px 10px; border-radius: 5px; color: #e5ebf1; }
+.wb-root button, .wb-import { display: inline-flex; align-items: center; gap: 5px; }
+.wb-root button:hover:not(:disabled), .wb-import:hover { background: #364354; }
+.wb-root button:disabled { opacity: .55; cursor: not-allowed; }
+.wb-root button[aria-pressed='true'], .wb-root .wb-primary { background: #173848; border-color: #52889e; color: #d8f6ff; }
+.wb-root :is(button, input, textarea, select):focus-visible, .wb-import:focus-within { outline: 2px solid #82cced; outline-offset: 2px; }
+.wb-writing { display: grid; grid-template-columns: minmax(150px, 220px) minmax(320px, 1fr) minmax(220px, 306px); gap: 12px; align-items: start; }
+.wb-panel { min-width: 0; background: #20232b; border: 1px solid #353942; border-radius: 8px; padding: 14px; }
+.wb-scenes { display: grid; gap: 5px; }
+.wb-scenes button { justify-content: space-between; text-align: left; }
+.wb-fields, .wb-fields label { display: grid; gap: 6px; }
+.wb-fields { gap: 11px; margin-bottom: 12px; }
+.wb-fields :is(input, textarea) { background: #15171c; border: 1px solid #414653; border-radius: 5px; color: #eef0f4; width: 100%; padding: 7px 9px; resize: vertical; }
+.wb-current p { white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: 12px; }
+.wb-shot-form { display: grid; grid-template-columns: 1fr 110px; gap: 8px; }
+.wb-comparison { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 8px; }
+.wb-comparison figure { background: #15171c; border-radius: 6px; overflow: hidden; }
+.wb-comparison :is(img, video), .wb-empty-media { width: 100%; height: 255px; object-fit: contain; }
+.wb-empty-media { display: grid; place-items: center; }
+.wb-comparison figcaption { padding: 6px 8px; }
+.wb-takes { margin: 10px 0; display: grid; gap: 6px; }
+.wb-import { position: relative; cursor: pointer; }
+.wb-import input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.wb-cut-rows { display: grid; gap: 8px; margin: 12px 0; }
+.wb-cut-rows li { display: grid; gap: 3px; border-bottom: 1px solid #353942; padding-bottom: 8px; }
+.wb-error { color: #ffc0b8; }
+@media (max-width: 950px) { .wb-writing { grid-template-columns: 150px minmax(250px, 1fr); } .wb-writing > aside:last-child { grid-column: 2; } }
+@media (max-width: 620px) { .wb-root { padding: 10px; } .wb-writing { grid-template-columns: 1fr; } .wb-writing > aside:last-child { grid-column: 1; } }
+.wb-brief, .wb-direction { margin-bottom: 12px; }
+.wb-root summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
+.wb-reference-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(136px, 240px); gap: 12px; align-items: start; }
+.wb-root label.wb-check { display: flex; align-items: center; }
+.wb-root .wb-check input { width: auto; }
+@media (max-width: 750px) { .wb-reference-layout { grid-template-columns: 1fr; } }
+.wb-proposal { white-space: pre-wrap; overflow-wrap: anywhere; }
+.wb-prompt-notes { display: grid; gap: 12px; }
+.wb-notes-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.wb-notes-header h2 { margin-bottom: 4px; }
+.wb-notes-search { display: flex; align-items: center; gap: 8px; width: min(300px, 100%); border: 1px solid #414653; background: #15171c; border-radius: 5px; padding: 6px 9px; }
+.wb-notes-search input { min-width: 0; width: 100%; background: transparent; color: #eef0f4; }
+.wb-notes-list { min-width: 0; display: grid; gap: 6px; }
+.wb-note-entry { min-width: 0; border: 1px solid #414653; border-radius: 6px; padding: 0 11px; background: #181b22; }
+.wb-note-entry summary { padding: 9px 0; }
+.wb-note-title { display: inline-block; max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; white-space: nowrap; }
+.wb-note-entry summary small { display: block; font-weight: 400; padding-left: 13px; }
+.wb-note-body { display: grid; gap: 8px; padding: 4px 0 12px; justify-items: start; }
+.wb-note-text { width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; color: #f0f3f7; }
+.wb-root { container-type: inline-size; overflow-wrap: anywhere; }
+.wb-project { flex: 1 1 300px; flex-wrap: nowrap; min-width: 0; }
+.wb-project > div { min-width: 0; }
+.wb-project p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.wb-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; color: #acb9cb; padding: 10px 14px; margin: 0 0 14px; background: #1d2530; border-radius: 7px; }
+.wb-summary strong, .wb-summary [role=status] { color: #99e1d8; font-variant-numeric: tabular-nums; }
+.wb-root .wb-warning { color: #f6c481; }
+.wb-root .wb-scenes { grid-template-columns: minmax(0, 1fr); }
+.wb-scenes small { flex-shrink: 0; }
+.wb-panel > p + .wb-actions, .wb-panel > p + button { margin-top: 10px; }
+.wb-note-tags { max-height: 116px; overflow: auto; padding: 3px; }
+.wb-prompt-notes, .wb-note-body { grid-template-columns: minmax(0, 1fr); }
+.wb-note-text { user-select: text; }
+@container (max-width: 860px) {
+  .wb-writing { grid-template-columns: 164px minmax(0, 1fr); }
+  .wb-writing > aside:last-child { grid-column: 2; }
+  .wb-reference-layout { grid-template-columns: 1fr; }
+}
+@container (max-width: 600px) {
+  .wb-writing, .wb-shot-form { grid-template-columns: minmax(0, 1fr); }
+  .wb-writing > aside:last-child { grid-column: 1; }
+  .wb-scenes { max-height: 240px; overflow: auto; }
+  .wb-toolbar { gap: 5px; }
+  .wb-root button { padding: 6px 8px; }
+}

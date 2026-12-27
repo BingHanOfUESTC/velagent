@@ -1,0 +1,4 @@
+# Local workspace files and generated test output
+.DS_Store
+/test/results/
+/reference/

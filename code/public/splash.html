@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VelAgent</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      color: #eef3ff;
+      background: radial-gradient(ellipse at 58% 42%, #24355d 0%, #101929 42%, #090d17 75%);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    main { padding: 24px; text-align: center; }
+    h1 { margin: 0; font-size: clamp(38px, 11vw, 76px); font-weight: 650; letter-spacing: -0.065em; }
+    p { margin: 12px 0 0; color: #b7c5dd; font-size: 14px; letter-spacing: 0.05em; }
+    #splash-status { position: absolute; bottom: 18px; color: #b7c5dd; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main><h1>VelAgent</h1><p>AI Video Workbench</p></main>
+  <div id="splash-status" role="status">Starting VelAgent…</div>
+</body>
+</html>
